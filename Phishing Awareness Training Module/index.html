@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Awareness Training</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Phishing Awareness Training</h1>
+
+        <!-- Slide content -->
+        <div id="slide">
+            <h2 id="slide-title"></h2>
+            <p id="slide-content"></p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="buttons">
+            <button onclick="prevSlide()">Previous</button>
+            <button onclick="nextSlide()">Next</button>
+        </div>
+
+        <!-- Quiz Section -->
+        <div id="quiz" style="display:none;">
+            <h2>Quick Quiz</h2>
+            <p>Question: Which of the following is a common sign of a phishing email?</p>
+            <button onclick="checkAnswer(this, true)">Suspicious link asking for your password</button>
+            <button onclick="checkAnswer(this, false)">Official email from your company domain</button>
+            <button onclick="checkAnswer(this, false)">Notification from your bank app</button>
+            <p id="quiz-result"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
